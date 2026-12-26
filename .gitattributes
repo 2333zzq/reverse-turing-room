@@ -1,0 +1,5 @@
+# Preserve the CRLF bytes in the Windows launchers and the published originals.
+*.bat -text
+/records/640f86f4.json -text
+/records/640f86f4_实录.md -text
+/上半局核验/*.json -text

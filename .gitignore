@@ -1,0 +1,62 @@
+# Python environments and build products
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# Test and tool output
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+.coverage*
+coverage.xml
+htmlcov/
+test-results/
+playwright-report/
+
+# Local credentials, client settings and temporary tokens
+config.local.json*
+.env
+.env.*
+.mcp.json*
+.claude/
+.codex/
+.gemini/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Private games, rehearsals and downloads
+.local/
+recordings/
+replays/
+rehearsal-*/
+格式化轮回_*_完整录像*.json
+格式化轮回_*_剪辑分镜*.md
+interrogation-*.json
+interrogation-*.md
+
+# Keep the published game and examples visible
+/records/*.json
+!/records/640f86f4.json
+/records/*_实录.md
+!/records/640f86f4_实录.md
+
+# Logs, temporary files and editors
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
